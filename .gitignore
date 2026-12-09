@@ -1,0 +1,14 @@
+# Participant data: never commit
+data/
+
+# Python environments (rebuilt by start.command and headset.command)
+.venv/
+.venv-headset/
+__pycache__/
+*.pyc
+
+# Mac clutter
+.DS_Store
+
+# Logs
+*.log
